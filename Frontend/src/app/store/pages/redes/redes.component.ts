@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { WHATSAPP_DISPLAY, WHATSAPP_URL } from '@services/cart.service';
 import { SeoService } from '@services/seo.service';
 import { PageHeroComponent } from '../../components/page-hero/page-hero.component';
 import { RevealOnScrollDirective } from '../../shared/reveal-on-scroll.directive';
@@ -88,7 +89,7 @@ export class RedesComponent {
   readonly socials: Social[] = [
     { name: 'Instagram', handle: '@emprm.ec', badge: '', desc: 'Sigue nuestras últimas colecciones, looks del día y contenido exclusivo', url: 'https://www.instagram.com/emprm.ec?igsh=MXBucGMwNHhidXRjbA==', cta: 'Visitar perfil', icon: 'instagram' },
     { name: 'TikTok', handle: '@emporioum96', badge: '', desc: 'Videos de moda, tips de estilo y tendencias', url: 'https://www.tiktok.com/@emporioum96?_r=1&_t=ZS-97QWzglahAi', cta: 'Visitar perfil', icon: 'tiktok' },
-    { name: 'WhatsApp', handle: '+593 99 862 1656', badge: 'Chat directo', desc: 'Contáctanos directamente para consultas y pedidos personalizados', url: 'https://wa.me/message/H7KMJRCKRF4DI1', cta: 'Abrir chat', icon: 'whatsapp' },
+    { name: 'WhatsApp', handle: WHATSAPP_DISPLAY, badge: 'Chat directo', desc: 'Contáctanos directamente para consultas y pedidos personalizados', url: WHATSAPP_URL, cta: 'Abrir chat', icon: 'whatsapp' },
   ];
 
   readonly hashtags = ['#EMPRMStyle', '#ModaMasculina', '#EstiloEMPRM', '#EleganciaModerna'];

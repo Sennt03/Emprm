@@ -1,6 +1,7 @@
 import { NgOptimizedImage } from '@angular/common';
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { WHATSAPP_DISPLAY, WHATSAPP_NUMBER, WHATSAPP_URL } from '@services/cart.service';
 import { STORE_NAV } from '../../shared/store.config';
 
 /** Pie de página de la tienda: marca, navegación, contacto y redes sociales. */
@@ -33,7 +34,7 @@ import { STORE_NAV } from '../../shared/store.config';
                 <path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"
                   stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
               </svg>
-              <a class="ft__link" href="tel:+593998621656">+593 99 862 1656</a>
+              <a class="ft__link" [href]="'tel:+' + phone">{{ phoneDisplay }}</a>
             </li>
             <li>
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -60,7 +61,7 @@ import { STORE_NAV } from '../../shared/store.config';
                 <path d="M16 3c.3 2.2 1.8 3.9 4 4.2v3c-1.5 0-2.9-.5-4-1.3V15a6 6 0 11-6-6c.34 0 .67.03 1 .09v3.04A3 3 0 1013 15V3h3z" fill="currentColor" />
               </svg>
             </a>
-            <a class="ft__social-btn" href="https://wa.me/message/H7KMJRCKRF4DI1" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <a class="ft__social-btn" [href]="whatsappUrl" target="_blank" rel="noopener" aria-label="WhatsApp">
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path d="M3.5 20.5l1.3-4.6A8 8 0 1112 20a8 8 0 01-4-1.1l-4.5 1.6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
                 <path d="M9 8.5c.2 2.5 2 4.3 4.5 4.5.6 0 1.2-.6 1.2-1.2l-1.6-.8-.8.8a4 4 0 01-1.6-1.6l.8-.8-.8-1.6c-.6 0-1.3.6-1.3 1.2z" fill="currentColor" />
@@ -80,4 +81,7 @@ import { STORE_NAV } from '../../shared/store.config';
 export class StoreFooterComponent {
   readonly year = new Date().getFullYear();
   readonly nav = STORE_NAV;
+  readonly phone = WHATSAPP_NUMBER;
+  readonly phoneDisplay = WHATSAPP_DISPLAY;
+  readonly whatsappUrl = WHATSAPP_URL;
 }

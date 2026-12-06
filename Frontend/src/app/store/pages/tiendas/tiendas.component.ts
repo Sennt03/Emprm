@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
+import { WHATSAPP_DISPLAY, WHATSAPP_URL } from '@services/cart.service';
 import { SeoService } from '@services/seo.service';
 import { PageHeroComponent } from '../../components/page-hero/page-hero.component';
 import { RevealOnScrollDirective } from '../../shared/reveal-on-scroll.directive';
@@ -20,6 +21,9 @@ interface Store extends StoreInput {
 }
 
 /** Página "Nuestras Tiendas": hero + tarjetas de tienda con datos y mapa. */
+/** Horario de atención de las tiendas. */
+const STORE_HOURS = 'Lun - Dom: 9:00 AM - 7:00 PM';
+
 @Component({
   selector: 'app-tiendas',
   imports: [PageHeroComponent, RevealOnScrollDirective],
@@ -107,17 +111,17 @@ export class TiendasComponent {
       {
         name: 'EMPRM NORTE',
         address: 'Quito Norte, Ecuador',
-        hours: 'Lun - Sáb: 10:00 AM - 8:00 PM | Dom: 11:00 AM - 6:00 PM',
-        phone: '+593 99 862 1656',
-        whatsapp: 'https://wa.me/593998621656',
+        hours: STORE_HOURS,
+        phone: WHATSAPP_DISPLAY,
+        whatsapp: WHATSAPP_URL,
         directionsUrl: 'https://maps.app.goo.gl/W6L9MiT2i26QrSqv9',
       },
       {
         name: 'EMPRM CENTRO',
         address: 'Quito Centro, Ecuador',
-        hours: 'Lun - Sáb: 10:00 AM - 8:00 PM | Dom: 11:00 AM - 6:00 PM',
-        phone: '+593 99 862 1656',
-        whatsapp: 'https://wa.me/593998621656',
+        hours: STORE_HOURS,
+        phone: WHATSAPP_DISPLAY,
+        whatsapp: WHATSAPP_URL,
         directionsUrl: 'https://maps.app.goo.gl/dwAyuY4hh3kktPri6',
       },
     ] satisfies StoreInput[]

@@ -4,8 +4,12 @@ import { environment } from '@env/environment';
 import { encodeOrder } from '../../store/shared/order-link';
 
 const CART_KEY = 'emprm_cart';
-/** Número de WhatsApp de la tienda para finalizar el pedido. */
-export const WHATSAPP_NUMBER = '593998621656';
+/** Número de WhatsApp/teléfono de la tienda (solo dígitos, formato wa.me). Cambiar AQUÍ y se actualiza en toda la tienda. */
+export const WHATSAPP_NUMBER = '593959095652';
+/** El mismo número, legible para mostrar en pantalla. */
+export const WHATSAPP_DISPLAY = '+593 95 909 5652';
+/** Enlace directo al chat de WhatsApp (sin mensaje prellenado). */
+export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`;
 /** Origen público de la tienda (sin barra final) para construir enlaces absolutos. */
 const SITE_ORIGIN = environment.url_site.replace(/\/+$/, '');
 

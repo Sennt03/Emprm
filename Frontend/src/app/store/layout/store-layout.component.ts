@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { WHATSAPP_NUMBER, WHATSAPP_URL } from '@services/cart.service';
 import { SeoService } from '@services/seo.service';
 import { CartDrawerComponent } from '../components/cart-drawer/cart-drawer.component';
 import { StoreFooterComponent } from '../components/store-footer/store-footer.component';
@@ -48,11 +49,11 @@ export class StoreLayoutComponent {
         sameAs: [
           'https://www.instagram.com/emprm.ec',
           'https://www.tiktok.com/@emporioum96',
-          'https://wa.me/593998621656',
+          WHATSAPP_URL,
         ],
         contactPoint: {
           '@type': 'ContactPoint',
-          telephone: '+593998621656',
+          telephone: `+${WHATSAPP_NUMBER}`,
           contactType: 'customer service',
           areaServed: 'EC',
         },

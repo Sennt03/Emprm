@@ -8,9 +8,9 @@ export default {
   {
     "renderMode": 0,
     "preload": [
-      "chunk-4VXMO3JP.js",
-      "chunk-ZTR753QE.js",
-      "chunk-AYZA3RV5.js",
+      "chunk-6VM2WYIQ.js",
+      "chunk-WGYXMIBP.js",
+      "chunk-VJYTTEGI.js",
       "chunk-XLB7FBS6.js",
       "chunk-4GILORHF.js",
       "chunk-UO7VFFY4.js"
@@ -259,25 +259,25 @@ export default {
   {
     "renderMode": 0,
     "preload": [
-      "chunk-4VXMO3JP.js",
-      "chunk-ZTR753QE.js",
-      "chunk-AYZA3RV5.js",
+      "chunk-6VM2WYIQ.js",
+      "chunk-WGYXMIBP.js",
+      "chunk-VJYTTEGI.js",
       "chunk-XLB7FBS6.js",
       "chunk-4GILORHF.js",
       "chunk-UO7VFFY4.js",
-      "chunk-H52XTFEP.js",
+      "chunk-PASM5DXB.js",
       "chunk-UCM6TQZJ.js",
       "chunk-EXZUYHEF.js",
-      "chunk-TFIDKJZI.js"
+      "chunk-CEV22OAY.js"
     ],
     "route": "/catalogo"
   },
   {
     "renderMode": 0,
     "preload": [
-      "chunk-4VXMO3JP.js",
-      "chunk-ZTR753QE.js",
-      "chunk-AYZA3RV5.js",
+      "chunk-6VM2WYIQ.js",
+      "chunk-WGYXMIBP.js",
+      "chunk-VJYTTEGI.js",
       "chunk-XLB7FBS6.js",
       "chunk-4GILORHF.js",
       "chunk-UO7VFFY4.js",
@@ -291,13 +291,13 @@ export default {
   {
     "renderMode": 0,
     "preload": [
-      "chunk-4VXMO3JP.js",
-      "chunk-ZTR753QE.js",
-      "chunk-AYZA3RV5.js",
+      "chunk-6VM2WYIQ.js",
+      "chunk-WGYXMIBP.js",
+      "chunk-VJYTTEGI.js",
       "chunk-XLB7FBS6.js",
       "chunk-4GILORHF.js",
       "chunk-UO7VFFY4.js",
-      "chunk-DNO3XPK2.js",
+      "chunk-NSYXSLGK.js",
       "chunk-EXZUYHEF.js"
     ],
     "route": "/producto/*"
@@ -305,13 +305,13 @@ export default {
   {
     "renderMode": 0,
     "preload": [
-      "chunk-4VXMO3JP.js",
-      "chunk-ZTR753QE.js",
-      "chunk-AYZA3RV5.js",
+      "chunk-6VM2WYIQ.js",
+      "chunk-WGYXMIBP.js",
+      "chunk-VJYTTEGI.js",
       "chunk-XLB7FBS6.js",
       "chunk-4GILORHF.js",
       "chunk-UO7VFFY4.js",
-      "chunk-EN2AHMS4.js",
+      "chunk-L6LJYUN7.js",
       "chunk-EXZUYHEF.js"
     ],
     "route": "/orden/*"
@@ -319,15 +319,15 @@ export default {
   {
     "renderMode": 0,
     "preload": [
-      "chunk-4VXMO3JP.js",
-      "chunk-ZTR753QE.js",
-      "chunk-AYZA3RV5.js",
+      "chunk-6VM2WYIQ.js",
+      "chunk-WGYXMIBP.js",
+      "chunk-VJYTTEGI.js",
       "chunk-XLB7FBS6.js",
       "chunk-4GILORHF.js",
       "chunk-UO7VFFY4.js",
-      "chunk-RMNR4N4E.js",
+      "chunk-U6KOO7X7.js",
       "chunk-3JYRHSNX.js",
-      "chunk-TFIDKJZI.js",
+      "chunk-CEV22OAY.js",
       "chunk-H5MBM42I.js"
     ],
     "route": "/historia"
@@ -335,15 +335,15 @@ export default {
   {
     "renderMode": 0,
     "preload": [
-      "chunk-4VXMO3JP.js",
-      "chunk-ZTR753QE.js",
-      "chunk-AYZA3RV5.js",
+      "chunk-6VM2WYIQ.js",
+      "chunk-WGYXMIBP.js",
+      "chunk-VJYTTEGI.js",
       "chunk-XLB7FBS6.js",
       "chunk-4GILORHF.js",
       "chunk-UO7VFFY4.js",
-      "chunk-SKKUXNQD.js",
+      "chunk-QPNXMMSF.js",
       "chunk-3JYRHSNX.js",
-      "chunk-TFIDKJZI.js",
+      "chunk-CEV22OAY.js",
       "chunk-H5MBM42I.js"
     ],
     "route": "/resenas"
@@ -351,14 +351,14 @@ export default {
   {
     "renderMode": 0,
     "preload": [
-      "chunk-4VXMO3JP.js",
-      "chunk-ZTR753QE.js",
-      "chunk-AYZA3RV5.js",
+      "chunk-6VM2WYIQ.js",
+      "chunk-WGYXMIBP.js",
+      "chunk-VJYTTEGI.js",
       "chunk-XLB7FBS6.js",
       "chunk-4GILORHF.js",
       "chunk-UO7VFFY4.js",
-      "chunk-5MZVJCRM.js",
-      "chunk-TFIDKJZI.js",
+      "chunk-7WDKRBIA.js",
+      "chunk-CEV22OAY.js",
       "chunk-H5MBM42I.js"
     ],
     "route": "/redes"
@@ -366,14 +366,14 @@ export default {
   {
     "renderMode": 0,
     "preload": [
-      "chunk-4VXMO3JP.js",
-      "chunk-ZTR753QE.js",
-      "chunk-AYZA3RV5.js",
+      "chunk-6VM2WYIQ.js",
+      "chunk-WGYXMIBP.js",
+      "chunk-VJYTTEGI.js",
       "chunk-XLB7FBS6.js",
       "chunk-4GILORHF.js",
       "chunk-UO7VFFY4.js",
-      "chunk-5XS77QLU.js",
-      "chunk-TFIDKJZI.js",
+      "chunk-PREKWPTE.js",
+      "chunk-CEV22OAY.js",
       "chunk-EJNHXCK7.js"
     ],
     "route": "/datos-envio"
@@ -381,14 +381,14 @@ export default {
   {
     "renderMode": 0,
     "preload": [
-      "chunk-4VXMO3JP.js",
-      "chunk-ZTR753QE.js",
-      "chunk-AYZA3RV5.js",
+      "chunk-6VM2WYIQ.js",
+      "chunk-WGYXMIBP.js",
+      "chunk-VJYTTEGI.js",
       "chunk-XLB7FBS6.js",
       "chunk-4GILORHF.js",
       "chunk-UO7VFFY4.js",
-      "chunk-LDAHURMW.js",
-      "chunk-TFIDKJZI.js",
+      "chunk-YZG3BH5S.js",
+      "chunk-CEV22OAY.js",
       "chunk-H5MBM42I.js"
     ],
     "route": "/tiendas"
@@ -396,9 +396,9 @@ export default {
   {
     "renderMode": 0,
     "preload": [
-      "chunk-4VXMO3JP.js",
-      "chunk-ZTR753QE.js",
-      "chunk-AYZA3RV5.js",
+      "chunk-6VM2WYIQ.js",
+      "chunk-WGYXMIBP.js",
+      "chunk-VJYTTEGI.js",
       "chunk-XLB7FBS6.js",
       "chunk-4GILORHF.js",
       "chunk-UO7VFFY4.js"
@@ -409,8 +409,8 @@ export default {
 ],
   entryPointToBrowserMapping: undefined,
   assets: {
-    'index.csr.html': {size: 23229, hash: '69a16bb3f8fe86fab3d9266b205d6bb2dd6ec456bcc0238654dde8ba6cfb88a9', text: () => import('./assets-chunks/index_csr_html.mjs').then(m => m.default)},
-    'index.server.html': {size: 15349, hash: '8ebfdec7cd66184c794916cd0cdb4b5c574a09f03d305e8730dfb6a24f377a70', text: () => import('./assets-chunks/index_server_html.mjs').then(m => m.default)},
+    'index.csr.html': {size: 23229, hash: '0e37697120fbf200b5bd7a908eec977f37ca1299c5658572a3b4db46e6dacce0', text: () => import('./assets-chunks/index_csr_html.mjs').then(m => m.default)},
+    'index.server.html': {size: 15349, hash: 'f404ecc487c7d668b02b8085cae3057418bdd357d551e938caa190a7bae96476', text: () => import('./assets-chunks/index_server_html.mjs').then(m => m.default)},
     'styles-AFAMJ2SG.css': {size: 9589, hash: '0Pw1iMQAL/4', text: () => import('./assets-chunks/styles-AFAMJ2SG_css.mjs').then(m => m.default)}
   },
 };
